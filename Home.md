@@ -1,3 +1,21 @@
+
+<div class="separator" style="clear: both; text-align: center;">
+<iframe allowfullscreen="" frameborder="0" height="315" src="https://camo.githubusercontent.com/a23c1ce8f5f96fd746f6cff28dc055a4bb22ddf7/68747470733a2f2f342e62702e626c6f6773706f742e636f6d2f2d2d53364b77664f714f4d382f56765075612d69506655492f4141414141414141414c592f6267384a35464a455468634251366b4b386e58626b63464b7932397a5251706d512f733430302f7366647364666668742e6a7067" width="500"></iframe>  
+</div>
+<div style="-khtml-opacity: 0.0; -moz-opacity: 0.0; background: black; filter: alpha(opacity=0); left: 160px; opacity: 0.0; position: absolute; top: 30px; visibility: visible z-index:1;">
+<script async="" src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+<!-- forex -->
+<br />
+<ins class="adsbygoogle" data-ad-client="ca-pub-3886411356204987" data-ad-slot="2453201754" style="display: inline-block; height: 600px; width: 300px;"></ins><script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div>
+
+
+
+
+
+
+
 <div class="separator" style="clear: both; text-align: center;">
 <a href="https://2.bp.blogspot.com/-xdzAyA48_KY/VvP8qG2rZHI/AAAAAAAAALo/OfgKvD8CfhsAEWedKHTkBpWUwP3q2kxEw/s1600/boton%2Bclic%2Baqui%2Bpara%2Bver%2BLVpC.gif" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="64" src="https://2.bp.blogspot.com/-xdzAyA48_KY/VvP8qG2rZHI/AAAAAAAAALo/OfgKvD8CfhsAEWedKHTkBpWUwP3q2kxEw/s320/boton%2Bclic%2Baqui%2Bpara%2Bver%2BLVpC.gif" width="320" /></a></div>
 <br />
